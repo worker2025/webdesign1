@@ -1,0 +1,21 @@
+<!--META {"title":"تمرین ۳","file":"hw3.html","noshot":true,"expect":["1","1","2","3","5","8","13"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>تمرین</title></head>
+<body>
+<script>
+  function fib(count) {
+    const out = [];
+    let a = 1, b = 1;
+    for (let i = 0; i < count; i++) {
+      out.push(a);
+      [a, b] = [b, a + b];
+    }
+    return out;
+  }
+  for (const x of fib(7)) {
+    console.log(x);
+  }
+</script>
+</body>
+</html>

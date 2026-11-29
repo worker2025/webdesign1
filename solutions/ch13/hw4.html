@@ -1,0 +1,23 @@
+<!--META {"title":"تمرین ۴","file":"index.html","w":420,"h":150,"play":[["click","#theme"],["eval","location.reload()"],["wait",400]],"assert":["document.body.classList.contains('dark')&&localStorage.getItem('theme')==='dark'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>تمرین ۴</title>
+  <style>
+    body { font-family: Vazirmatn, sans-serif; margin: 0; padding: 16px; background: #fff; color: #222; }
+    body.dark { background: #1b2430; color: #f3f8fc; }
+    button { font: inherit; padding: 4px 12px; }
+  </style>
+</head>
+<body>
+  <p>حالت انتخابی شما بعد از تازه‌سازی هم می‌ماند.</p>
+  <button id="theme">تغییر حالت</button>
+  <script>
+    if (localStorage.getItem("theme") === "dark") document.body.classList.add("dark");
+    document.getElementById("theme").addEventListener("click", function () {
+      const dark = document.body.classList.toggle("dark");
+      localStorage.setItem("theme", dark ? "dark" : "light");
+    });
+  </script>
+</body>
+</html>

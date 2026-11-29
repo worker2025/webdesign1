@@ -1,0 +1,6 @@
+[
+  { "name": "اسپرسو", "price": 80000, "img": "img/cup.svg" },
+  { "name": "لاته", "price": 95000, "img": "img/product1.svg" },
+  { "name": "چای ماسالا", "price": 70000, "img": "img/product2.svg" },
+  { "name": "کیک شکلاتی", "price": 120000, "img": "img/product3.svg" }
+]

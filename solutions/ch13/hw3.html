@@ -1,0 +1,23 @@
+<!--META {"title":"تمرین ۳","file":"index.html","w":420,"h":150,"wait":600,"play":[["click","#sum"],["wait",300]],"assert":["document.getElementById('total').textContent.includes('۳۶۵٬۰۰۰')"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>تمرین ۳</title>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px} button{font:inherit;padding:4px 12px}</style>
+</head>
+<body>
+  <button id="sum">جمع قیمت منو</button>
+  <p id="total"></p>
+  <script>
+    document.getElementById("sum").addEventListener("click", function () {
+      fetch("data/menu.json")
+        .then((r) => r.json())
+        .then(function (items) {
+          const total = items.reduce((t, it) => t + it.price, 0);
+          document.getElementById("total").textContent =
+            "جمع: " + total.toLocaleString("fa-IR") + " تومان";
+        });
+    });
+  </script>
+</body>
+</html>

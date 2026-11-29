@@ -1,0 +1,21 @@
+<!--META {"title":"تمرین ۲","file":"index.html","w":420,"h":140,"play":[["click","#theme"]],"assert":["document.body.classList.contains('dark')"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>تمرین ۲</title>
+  <style>
+    body { font-family: Vazirmatn, sans-serif; margin: 0; padding: 16px; background: #fff; color: #222; }
+    body.dark { background: #1b2430; color: #f3f8fc; }
+    button { font: inherit; padding: 4px 12px; }
+  </style>
+</head>
+<body>
+  <p>این صفحه حالت تیره دارد.</p>
+  <button id="theme">تغییر حالت</button>
+  <script>
+    document.getElementById("theme").addEventListener("click", function () {
+      document.body.classList.toggle("dark");
+    });
+  </script>
+</body>
+</html>

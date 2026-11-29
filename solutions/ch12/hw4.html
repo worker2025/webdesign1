@@ -1,0 +1,33 @@
+<!--META {"title":"تمرین ۴","file":"index.html","w":420,"h":220,"wait":600,"play":[["fill","#q","چ"],["wait",200]],"assert":["document.querySelectorAll('#list li').length===1&&document.querySelector('#list li').textContent.startsWith('چای')"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>تمرین ۴</title>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px} input{font:inherit;padding:4px}</style>
+</head>
+<body>
+  <input id="q" placeholder="جست‌وجو">
+  <ul id="list"></ul>
+  <script>
+    let all = [];
+    function show(text) {
+      const ul = document.getElementById("list");
+      ul.innerHTML = "";
+      for (const p of all) {
+        if (p.name.includes(text)) {
+          const li = document.createElement("li");
+          li.textContent = p.name + " — " + p.price.toLocaleString("fa-IR");
+          ul.appendChild(li);
+        }
+      }
+    }
+    fetch("data/products.json").then((r) => r.json()).then(function (d) {
+      all = d;
+      show("");
+    });
+    document.getElementById("q").addEventListener("input", function (e) {
+      show(e.target.value.trim());
+    });
+  </script>
+</body>
+</html>

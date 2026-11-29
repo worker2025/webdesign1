@@ -1,0 +1,29 @@
+<!--META {"title":"تمرین ۲","file":"index.html","w":420,"h":150,"play":[["click","#add"],["click","#add"],["click","#clear"]],"assert":["document.getElementById('n').textContent==='۰'&&localStorage.getItem('cart2')===null"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>تمرین ۲</title>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px} button{font:inherit;padding:4px 12px}</style>
+</head>
+<body>
+  <p>سبد: <strong id="n">۰</strong></p>
+  <button id="add">افزودن</button>
+  <button id="clear">خالی کردن سبد</button>
+  <script>
+    let count = Number(localStorage.getItem("cart2")) || 0;
+    const out = document.getElementById("n");
+    function show() { out.textContent = count.toLocaleString("fa-IR"); }
+    document.getElementById("add").addEventListener("click", function () {
+      count++;
+      localStorage.setItem("cart2", count);
+      show();
+    });
+    document.getElementById("clear").addEventListener("click", function () {
+      count = 0;
+      localStorage.removeItem("cart2");
+      show();
+    });
+    show();
+  </script>
+</body>
+</html>

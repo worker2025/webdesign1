@@ -1,0 +1,19 @@
+<!--META {"title": "تمرین ۴", "file": "hw4.html", "noshot": true, "expect": ["{name: 'کتاب', price: 90000}", "(2) [{name: 'کتاب', price: 90000}, {name: 'دفتر', price: 180000}]", "جمع: 270000", "گران‌ترین: دفتر"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>تمرین</title></head>
+<body>
+<script>
+  const items = [
+    { name: "کتاب", price: 90000 },
+    { name: "دفتر", price: 180000 }
+  ];
+  console.log(items[0]);
+  console.log(items);
+  const total = items.reduce((t, it) => t + it.price, 0);
+  console.log("جمع: " + total);
+  const priciest = items.reduce((a, b) => (a.price > b.price ? a : b));
+  console.log("گران‌ترین: " + priciest.name);
+</script>
+</body>
+</html>

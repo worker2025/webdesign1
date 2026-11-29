@@ -1,0 +1,18 @@
+<!--META {"title":"تمرین ۳","file":"index.html","variants":[700,360],"h":220,"assert":["getComputedStyle(document.querySelector('.cards')).gridTemplateColumns.length>0"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تمرین ۳</title>
+  <style>
+    body { margin: 8px; font-family: Vazirmatn, sans-serif; }
+    .cards { display: grid; grid-template-columns: 1fr; gap: 8px; }
+    .cards div { background: #ebf7f0; padding: 20px; text-align: center; border-radius: 8px; }
+    @media (min-width: 600px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="cards"><div>الف</div><div>ب</div><div>ج</div></div>
+</body>
+</html>

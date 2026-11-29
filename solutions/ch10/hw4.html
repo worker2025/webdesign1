@@ -1,0 +1,15 @@
+<!--META {"title":"تمرین ۴","file":"index.html","w":520,"h":200,"assert":["document.querySelector('.price').textContent.includes('۱٬۲۵۰٬۰۰۰')"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>تمرین ۴</title>
+<style>body{font-family:Vazirmatn,sans-serif;margin:16px}</style></head>
+<body>
+  <h2>لپ‌تاپ نمونه</h2>
+  <p class="price"></p>
+  <script>
+    const price = 1250000;
+    document.querySelector(".price").textContent =
+      "قیمت: " + price.toLocaleString("fa-IR") + " تومان";
+  </script>
+</body>
+</html>

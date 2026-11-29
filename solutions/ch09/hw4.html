@@ -1,0 +1,20 @@
+<!--META {"title":"تمرین ۴","file":"index.html","variants":[700,360],"h":300,"assert":["document.querySelector('footer').getBoundingClientRect().bottom<=document.documentElement.scrollHeight"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>تمرین ۴</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 8px; font-family: Vazirmatn, sans-serif; }
+    .layout { display: grid; gap: 8px; grid-template-columns: 1fr; grid-template-areas: "h" "m" "s" "f"; }
+    header { grid-area: h; } main { grid-area: m; } aside { grid-area: s; } footer { grid-area: f; }
+    .layout > * { padding: 12px; background: #eef3f9; border: 1px solid #14507a; }
+    @media (min-width: 600px) {
+      .layout { grid-template-columns: 3fr 1fr; grid-template-areas: "h h" "m s" "f f"; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout"><header>سرصفحه</header><main>محتوا</main><aside>کناری</aside><footer>پاورقی</footer></div>
+</body>
+</html>

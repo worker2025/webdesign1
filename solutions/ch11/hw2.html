@@ -1,0 +1,17 @@
+<!--META {"title":"تمرین ۲","file":"hw2.html","noshot":true,"expect":["میانگین: 15.67","وضعیت: قبول"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>تمرین</title></head>
+<body>
+<script>
+  const scores = [14, 18, 15];
+  let sum = 0;
+  for (const s of scores) {
+    sum += s;
+  }
+  const avg = sum / scores.length;
+  console.log("میانگین:", avg.toFixed(2));
+  console.log("وضعیت:", avg >= 10 ? "قبول" : "مردود");
+</script>
+</body>
+</html>

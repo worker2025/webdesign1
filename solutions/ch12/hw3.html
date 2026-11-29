@@ -1,0 +1,19 @@
+<!--META {"title":"تمرین ۳","file":"index.html","w":420,"h":180,"play":[["fill","#msg","سلام دنیا"]],"assert":["document.getElementById('info').textContent==='۹ از ۱۰۰'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>تمرین ۳</title>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px} textarea{font:inherit;width:100%}</style>
+</head>
+<body>
+  <textarea id="msg" rows="3" maxlength="100"></textarea>
+  <p id="info">۰ از ۱۰۰</p>
+  <script>
+    const box = document.getElementById("msg");
+    box.addEventListener("input", function () {
+      const n = box.value.length.toLocaleString("fa-IR");
+      document.getElementById("info").textContent = n + " از " + (100).toLocaleString("fa-IR");
+    });
+  </script>
+</body>
+</html>

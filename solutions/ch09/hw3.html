@@ -1,0 +1,17 @@
+<!--META {"title":"تمرین ۳","file":"index.html","w":520,"h":240,"assert":["getComputedStyle(document.querySelector('.gallery')).gridTemplateColumns.split(' ').length===2&&document.querySelectorAll('.gallery img').length===4"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>تمرین ۳</title>
+  <style>
+    .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 8px; }
+    .gallery img { width: 100%; display: block; }
+  </style>
+</head>
+<body>
+  <div class="gallery">
+    <img src="img/product1.svg" alt="محصول ۱"><img src="img/product2.svg" alt="محصول ۲">
+    <img src="img/product3.svg" alt="محصول ۳"><img src="img/product4.svg" alt="محصول ۴">
+  </div>
+</body>
+</html>

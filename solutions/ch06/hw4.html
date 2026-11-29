@@ -1,0 +1,15 @@
+<!--META {"title":"تمرین ۴","file":"index.html","noshot":true,"expect":["عنوان: 27","توضیح: 59"],"assert":["document.title.length>0"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>آموزش طراحی وب برای مبتدیان</title>
+  <meta name="description" content="دورهٔ گام‌به‌گام HTML و CSS و JavaScript با مثال‌های فارسی.">
+</head>
+<body>
+  <script>
+    console.log("عنوان:", document.title.length);
+    console.log("توضیح:", document.querySelector('meta[name="description"]').content.length);
+  </script>
+</body>
+</html>

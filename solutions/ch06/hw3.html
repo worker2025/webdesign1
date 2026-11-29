@@ -1,0 +1,13 @@
+<!--META {"title":"تمرین ۳","file":"index.html","w":520,"h":200,"expect":["تصویر بدون alt: 0"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>اصلاح alt</title></head>
+<body>
+  <img src="img/product1.svg" alt="بستهٔ قرمز" width="90">
+  <img src="img/product2.svg" alt="بستهٔ سبز" width="90">
+  <script>
+    const bad = [...document.querySelectorAll("img")].filter(function (i) { return !i.hasAttribute("alt"); });
+    console.log("تصویر بدون alt:", bad.length);
+  </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!--META {"title":"خواندن JSON با fetch و نمایش در صفحه","file":"index.html","w":480,"h":200,"wait":600,"assert":["document.querySelectorAll('#menu li').length===3"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>منو</title>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px}</style>
+</head>
+<body>
+  <h2>منو</h2>
+  <ul id="menu"></ul>
+  <script>
+    fetch("data/products.json")
+      .then(function (res) {
+        if (!res.ok) throw new Error("خطای شبکه: " + res.status);
+        return res.json();
+      })
+      .then(function (items) {
+        const ul = document.getElementById("menu");
+        for (const it of items) {
+          const li = document.createElement("li");
+          li.textContent = it.name + " — " + it.price.toLocaleString("fa-IR") + " تومان";
+          ul.appendChild(li);
+        }
+      })
+      .catch(function (err) {
+        document.getElementById("menu").textContent = err.message;
+      });
+  </script>
+</body>
+</html>

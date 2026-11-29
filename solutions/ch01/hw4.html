@@ -1,0 +1,17 @@
+<!--META {"title":"تمرین ۴","file":"hw4.html","noshot":true,"err":["HTTP 404"],
+ "expect":["صفحه پیدا نشد"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>تمرین ۴</title></head>
+<body>
+<script>
+  fetch("missing.html").then(function (res) {
+    if (res.status === 404) {
+      console.log("صفحه پیدا نشد");
+    } else {
+      console.log("صفحه با کد " + res.status + " دریافت شد");
+    }
+  });
+</script>
+</body>
+</html>

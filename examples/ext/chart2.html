@@ -1,0 +1,32 @@
+<!--META {"title":"Chart.js: نمودار خطی با داده از فایل JSON","file":"index.html","w":560,"h":300,"wait":800,"assert":["Chart.getChart('c2').data.datasets.length===2&&Chart.getChart('c2').data.labels.length===5"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>نمودار خطی</title></head>
+<body>
+  <canvas id="c2" width="500" height="280" role="img" aria-label="مقایسهٔ فروش دو هفته"></canvas>
+  <script src="libs/chart.umd.js"></script>
+  <script>
+    Chart.defaults.font.family = "Vazirmatn, sans-serif";
+    fetch("data/sales.json")
+      .then((res) => res.json())
+      .then(function (d) {
+        new Chart(document.getElementById("c2"), {
+          type: "line",
+          data: {
+            labels: d.days,
+            datasets: [
+              { label: "هفتهٔ پیش", data: d.lastWeek, borderColor: "#999", tension: 0.3 },
+              { label: "این هفته", data: d.thisWeek, borderColor: "#14507a", tension: 0.3 }
+            ]
+          },
+          options: {
+            responsive: false,
+            animation: false,
+            scales: { x: { reverse: true }, y: { position: "right" } },
+            plugins: { legend: { rtl: true, textDirection: "rtl" } }
+          }
+        });
+      });
+  </script>
+</body>
+</html>

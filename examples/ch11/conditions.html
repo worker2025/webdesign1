@@ -1,0 +1,25 @@
+<!--META {"title": "شرط: if، else if و عملگرهای منطقی", "file": "index.html", "noshot": true, "expect": ["عالی خوب نیازمند تلاش", "ورود مجاز است", "بزرگسال"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>JS</title></head>
+<body>
+<script>
+  function grade(score) {
+    if (score >= 17) {
+      return "عالی";
+    } else if (score >= 12) {
+      return "خوب";
+    } else {
+      return "نیازمند تلاش";
+    }
+  }
+  console.log(grade(18), grade(14), grade(8));
+
+  const age = 20, hasCard = true;
+  if (age >= 18 && hasCard) {
+    console.log("ورود مجاز است");
+  }
+  console.log(age < 18 ? "نوجوان" : "بزرگسال");
+</script>
+</body>
+</html>

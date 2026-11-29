@@ -1,0 +1,20 @@
+<!--META {"title":"block، inline، inline-block و none","file":"index.html","w":520,"h":260,"assert":["getComputedStyle(document.querySelector('.hide')).display==='none'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>display</title>
+  <style>
+    span, div { padding: 6px 12px; margin: 3px; }
+    .blk { display: block; background: #cfe4f7; }
+    .inl { display: inline; background: #ffd9b3; }
+    .ib  { display: inline-block; width: 120px; background: #d3ece6; }
+    .hide { display: none; }
+  </style>
+</head>
+<body>
+  <div class="blk">block: کل عرض را می‌گیرد</div>
+  <span class="inl">inline</span><span class="inl">کنار هم می‌آیند</span>
+  <span class="ib">inline-block با عرض</span>
+  <div class="hide">این عنصر دیده نمی‌شود</div>
+</body>
+</html>

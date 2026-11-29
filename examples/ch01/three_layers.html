@@ -1,0 +1,24 @@
+<!--META {"title":"سه لایهٔ یک صفحهٔ وب: ساختار، ظاهر، رفتار","file":"index.html","w":560,"h":200,
+ "play":[["click","#btn"]],"assert":["document.getElementById('msg').textContent === 'این متن با JavaScript تغییر کرد.'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>سه لایه</title>
+  <style>
+    body { font-family: Vazirmatn, sans-serif; text-align: center; }
+    h1 { color: #14507a; }
+    button { padding: 6px 16px; }
+  </style>
+</head>
+<body>
+  <h1>سلام وب!</h1>
+  <p id="msg">این متن با HTML نوشته شده است.</p>
+  <button id="btn">کلیک کنید</button>
+  <script>
+    document.getElementById("btn").onclick = function () {
+      document.getElementById("msg").textContent = "این متن با JavaScript تغییر کرد.";
+    };
+  </script>
+</body>
+</html>

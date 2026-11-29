@@ -1,0 +1,20 @@
+<!--META {"title":"Alpine.js: جست‌وجوی زنده در یک فهرست","file":"index.html","w":520,"h":220,"wait":400,"play":[["fill","#q","چ"]],"assert":["document.querySelectorAll('#list li').length===1&&document.querySelector('#list li').textContent==='چای'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>Alpine</title>
+  <script src="libs/alpine.min.js" defer></script>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px} input{font:inherit;padding:4px}</style>
+</head>
+<body>
+  <div x-data="{ q: '', items: ['قهوه', 'چای', 'شیر', 'کیک'],
+                 get shown() { return this.items.filter(i => i.includes(this.q)); } }">
+    <input id="q" x-model="q" placeholder="جست‌وجو">
+    <ul id="list">
+      <template x-for="item in shown" :key="item">
+        <li x-text="item"></li>
+      </template>
+    </ul>
+  </div>
+</body>
+</html>

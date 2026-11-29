@@ -1,0 +1,40 @@
+<!--META {"title":"گام ۲: افزودن شیوه‌نامه","maxh":650,"file":"css/cafe.css","w":700,"h":300,"assert":["getComputedStyle(document.querySelector('.top')).display==='flex'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>کافه گل‌سنگ</title>
+  <meta name="description" content="منو و سفارش آنلاین کافه گل‌سنگ.">
+  <link rel="stylesheet" href="css/cafe.css">
+</head>
+<body>
+  <header class="top">
+    <h1>کافه گل‌سنگ</h1>
+    <nav><a href="#menu">منو</a><a href="#contact">تماس</a></nav>
+    <p class="cart">سبد: <strong id="cart-count">۰</strong></p>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="img/cup.svg" alt="فنجان قهوه">
+      <p>قهوهٔ تازه، هر صبح.</p>
+    </section>
+    <section id="menu">
+      <h2>منو</h2>
+      <div id="menu-list" class="grid"></div>
+    </section>
+    <section id="contact">
+      <h2>تماس با ما</h2>
+      <form id="contact-form" novalidate>
+        <label for="email">ایمیل</label>
+        <input id="email" type="email">
+        <label for="text">پیام</label>
+        <textarea id="text" rows="3"></textarea>
+        <button type="submit">ارسال</button>
+        <p id="form-msg" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>همهٔ حقوق محفوظ است.</p></footer>
+</body>
+</html>

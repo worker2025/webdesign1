@@ -1,0 +1,40 @@
+<!--META {"title":"React: فهرست کارت‌ها با فیلتر زنده","file":"index.html","w":520,"h":260,"wait":400,"play":[["fill","#q","ل"]],"assert":["document.querySelectorAll('.card').length===1&&document.querySelector('.card').textContent.includes('لاته')"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>React</title>
+  <style>
+    body{font-family:Vazirmatn,sans-serif;margin:16px} input{font:inherit;padding:4px}
+    .card{display:inline-block;border:1px solid #888;border-radius:8px;padding:8px 14px;margin:6px}
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="libs/react.production.min.js"></script>
+  <script src="libs/react-dom.production.min.js"></script>
+  <script src="libs/htm.umd.js"></script>
+  <script>
+    const html = htm.bind(React.createElement);
+    const MENU = [
+      { id: 1, name: "اسپرسو", price: 80000 },
+      { id: 2, name: "لاته", price: 95000 },
+      { id: 3, name: "چای", price: 45000 }
+    ];
+
+    function Card(props) {
+      return html`<div className="card"><b>${props.name}</b><br />${props.price.toLocaleString("fa-IR")} تومان</div>`;
+    }
+
+    function App() {
+      const [q, setQ] = React.useState("");
+      const shown = MENU.filter((m) => m.name.includes(q));
+      return html`<div>
+        <input id="q" value=${q} onInput=${(e) => setQ(e.target.value)} placeholder="جست‌وجو" />
+        <div>${shown.map((m) => html`<${Card} key=${m.id} name=${m.name} price=${m.price} />`)}</div>
+      </div>`;
+    }
+
+    ReactDOM.createRoot(document.getElementById("root")).render(html`<${App} />`);
+  </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!--META {"title":"فهرست کارها با localStorage (ماندگار بعد از تازه‌سازی)","file":"index.html","w":480,"h":260,"play":[["fill","#t","خرید نان"],["click","#add"],["fill","#t","مطالعه"],["click","#add"],["eval","location.reload()"],["wait",500]],"assert":["document.querySelectorAll('#items li').length===2&&localStorage.getItem('todos')!==null"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>کارها</title>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px} input,button{font:inherit;padding:4px 10px}</style>
+</head>
+<body>
+  <input id="t" placeholder="کار تازه">
+  <button id="add">افزودن</button>
+  <ul id="items"></ul>
+  <script>
+    let todos = [];
+    try {
+      todos = JSON.parse(localStorage.getItem("todos")) || [];
+    } catch (e) {
+      todos = [];
+    }
+    function render() {
+      const ul = document.getElementById("items");
+      ul.innerHTML = "";
+      for (const t of todos) {
+        const li = document.createElement("li");
+        li.textContent = t;
+        ul.appendChild(li);
+      }
+    }
+    document.getElementById("add").addEventListener("click", function () {
+      const input = document.getElementById("t");
+      if (input.value.trim() === "") return;
+      todos.push(input.value.trim());
+      localStorage.setItem("todos", JSON.stringify(todos));
+      input.value = "";
+      render();
+    });
+    render();
+  </script>
+</body>
+</html>

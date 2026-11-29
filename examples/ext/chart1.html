@@ -1,0 +1,20 @@
+<!--META {"title":"Chart.js: نمودار میله‌ای ساده","file":"index.html","w":560,"h":300,"wait":500,"assert":["Chart.getChart('c').data.datasets[0].data.length===4&&Chart.getChart('c').config.type==='bar'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>نمودار</title></head>
+<body>
+  <canvas id="c" width="480" height="270" role="img" aria-label="نمودار فروش امروز"></canvas>
+  <script src="libs/chart.umd.js"></script>
+  <script>
+    Chart.defaults.font.family = "Vazirmatn, sans-serif";
+    new Chart(document.getElementById("c"), {
+      type: "bar",
+      data: {
+        labels: ["اسپرسو", "لاته", "چای", "کیک"],
+        datasets: [{ label: "فروش امروز (عدد)", data: [32, 21, 15, 9], backgroundColor: "#8b5a3c" }]
+      },
+      options: { responsive: false, animation: false }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!--META {"title": "انتخاب و تغییر عنصرها با DOM", "file": "index.html", "w": 480, "h": 200, "assert": ["document.querySelector('#title').textContent==='عنوان تازه'&&document.querySelectorAll('li').length===2&&document.querySelector('#list').classList.contains('boxed')"], "expect": ["2"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>DOM</title>
+  <style>.boxed { border: 2px solid #14507a; padding: 8px 28px; max-width: 200px; }</style>
+</head>
+<body>
+  <h1 id="title">عنوان اولیه</h1>
+  <ul id="list"><li>یک</li></ul>
+  <script>
+    const title = document.querySelector("#title");
+    title.textContent = "عنوان تازه";
+    title.style.color = "#14507a";
+
+    const li = document.createElement("li");
+    li.textContent = "دو";
+    const list = document.querySelector("#list");
+    list.appendChild(li);
+    list.classList.add("boxed");
+    console.log(document.querySelectorAll("li").length);
+  </script>
+</body>
+</html>

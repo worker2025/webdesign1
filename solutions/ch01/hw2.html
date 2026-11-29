@@ -1,0 +1,17 @@
+<!--META {"title":"تمرین ۲","file":"hw2.html","noshot":true,
+ "expect":["https:","shop.example.ir","8080","/books/web.html","12","#reviews"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>تمرین ۲</title></head>
+<body>
+<script>
+  const u = new URL("https://shop.example.ir:8080/books/web.html?id=12&lang=fa#reviews");
+  console.log(u.protocol);                // https:
+  console.log(u.hostname);                // shop.example.ir
+  console.log(u.port);                    // 8080
+  console.log(u.pathname);                // /books/web.html
+  console.log(u.searchParams.get("id"));  // 12
+  console.log(u.hash);                    // #reviews
+</script>
+</body>
+</html>

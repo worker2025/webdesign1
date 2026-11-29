@@ -1,0 +1,16 @@
+<!--META {"title":"نمایش عددها با ارقام فارسی با Intl","file":"index.html","w":520,"h":160,"expect":["۱۲۳۴۵۶","۱٬۲۳۴٬۵۶۷","۷۵٪"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>ارقام</title></head>
+<body>
+  <p id="out"></p>
+  <script>
+    const fa = new Intl.NumberFormat("fa-IR");
+    const pct = new Intl.NumberFormat("fa-IR", { style: "percent" });
+    console.log(fa.format(123456).replace(/٬/g, ""));
+    console.log(fa.format(1234567));
+    console.log(pct.format(0.75));
+    document.getElementById("out").textContent = "قیمت: " + fa.format(1234567) + " تومان";
+  </script>
+</body>
+</html>

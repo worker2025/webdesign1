@@ -1,0 +1,14 @@
+<!--META {"title":"خطای عمدی: اسکریپت پیش از عنصر","file":"error.html","noshot":true,"teach_err":true,"err":["Cannot read properties of null"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>خطا</title>
+  <script>
+    // این اسکریپت پیش از ساخته شدن عنصر اجرا می‌شود
+    console.log(document.getElementById("msg").textContent);
+  </script>
+</head>
+<body>
+  <p id="msg">سلام</p>
+</body>
+</html>

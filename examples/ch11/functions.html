@@ -1,0 +1,21 @@
+<!--META {"title": "تابع: تعریف، پارامتر، بازگشت و تابع پیکانی", "file": "index.html", "noshot": true, "expect": ["20", "42", "سلام علی", "سلام مهمان"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>JS</title></head>
+<body>
+<script>
+  function area(w, h) {
+    return w * h;
+  }
+  const double = (x) => x * 2;
+  function greet(name = "مهمان") {
+    return "سلام " + name;
+  }
+
+  console.log(area(4, 5));
+  console.log(double(21));
+  console.log(greet("علی"));
+  console.log(greet());
+</script>
+</body>
+</html>

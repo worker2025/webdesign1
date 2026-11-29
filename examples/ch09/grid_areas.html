@@ -1,0 +1,22 @@
+<!--META {"title":"چیدمان صفحه با grid-template-areas","file":"index.html","w":560,"h":300,"assert":["getComputedStyle(document.querySelector('.page')).display==='grid'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>areas</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 8px; font-family: Vazirmatn, sans-serif; }
+    .page { display: grid; gap: 8px; min-height: 260px;
+            grid-template-columns: 1fr 3fr;
+            grid-template-rows: auto 1fr auto;
+            grid-template-areas: "head head" "side main" "foot foot"; }
+    .page > * { padding: 10px; border: 1px solid #14507a; background: #eef3f9; border-radius: 6px; }
+    header { grid-area: head; } aside { grid-area: side; } main { grid-area: main; background: #fff; } footer { grid-area: foot; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>سرصفحه</header><aside>ستون کناری</aside><main>محتوای اصلی</main><footer>پاورقی</footer>
+  </div>
+</body>
+</html>

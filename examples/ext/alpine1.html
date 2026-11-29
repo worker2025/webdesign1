@@ -1,0 +1,17 @@
+<!--META {"title":"Alpine.js: شمارنده و نمایش/پنهان‌سازی","file":"index.html","w":520,"h":200,"wait":400,"play":[["click","#plus"],["click","#plus"],["click","#toggle"]],"assert":["document.getElementById('n').textContent==='۲'&&getComputedStyle(document.getElementById('more')).display!=='none'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>Alpine</title>
+  <script src="libs/alpine.min.js" defer></script>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px} button{font:inherit;padding:4px 12px}</style>
+</head>
+<body>
+  <div x-data="{ count: 0, open: false }">
+    <button id="plus" @click="count++">افزودن</button>
+    <strong id="n" x-text="count.toLocaleString('fa-IR')"></strong>
+    <button id="toggle" @click="open = !open">جزئیات</button>
+    <p id="more" x-show="open">این متن فقط وقتی دیده می‌شود که open برابر true باشد.</p>
+  </div>
+</body>
+</html>

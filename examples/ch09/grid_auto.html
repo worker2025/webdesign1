@@ -1,0 +1,16 @@
+<!--META {"title":"شبکهٔ خودتنظیم با auto-fit و minmax","file":"index.html","variants":[700,360],"h":200,"assert":["getComputedStyle(document.querySelector('.cards')).gridTemplateColumns.length>0"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>auto-fit</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 8px; font-family: Vazirmatn, sans-serif; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+    .cards div { background: #e4daf0; padding: 22px 8px; text-align: center; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="cards"><div>کارت ۱</div><div>کارت ۲</div><div>کارت ۳</div><div>کارت ۴</div><div>کارت ۵</div></div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!--META {"title":"تفاوت content-box و border-box","file":"index.html","w":520,"h":220,"expect":["content-box: 292","border-box: 240"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>box-sizing</title>
+  <style>
+    div { width: 240px; padding: 20px; border: 6px solid #14507a; margin-bottom: 8px; background: #e8eff7; }
+    #a { box-sizing: content-box; }
+    #b { box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <div id="a">content-box</div>
+  <div id="b">border-box</div>
+  <script>
+    console.log("content-box:", document.getElementById("a").offsetWidth);
+    console.log("border-box:", document.getElementById("b").offsetWidth);
+  </script>
+</body>
+</html>

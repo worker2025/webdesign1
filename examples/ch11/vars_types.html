@@ -1,0 +1,21 @@
+<!--META {"title": "متغیر، نوع داده و رشتهٔ الگو", "file": "index.html", "noshot": true, "expect": ["سارا 20 true", "string number boolean", "object undefined", "سارا امسال 20 ساله است.", "مریم"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>JS</title></head>
+<body>
+<script>
+  let name = "سارا";            // رشته
+  const age = 20;               // عدد
+  let isStudent = true;         // بولی
+  let nothing = null;           // تهی
+  let notSet;                   // تعریف‌نشده
+
+  console.log(name, age, isStudent);
+  console.log(typeof name, typeof age, typeof isStudent);
+  console.log(typeof nothing, typeof notSet);
+  console.log(`${name} امسال ${age} ساله است.`);
+  name = "مریم";   // let را می‌توان تغییر داد
+  console.log(name);
+</script>
+</body>
+</html>

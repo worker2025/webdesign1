@@ -1,0 +1,17 @@
+<!--META {"title":"اجزای یک نشانی (URL) با JavaScript","file":"url_parts.html","w":560,"h":120,"noshot":true,
+ "expect":["https:","example.com","/menu/coffee.html","?size=large","#price"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>اجزای URL</title></head>
+<body>
+<p>کنسول را باز کنید (F12).</p>
+<script>
+  const u = new URL("https://example.com/menu/coffee.html?size=large#price");
+  console.log(u.protocol); // پروتکل
+  console.log(u.hostname); // نام میزبان
+  console.log(u.pathname); // مسیر فایل
+  console.log(u.search);   // پرس‌وجو
+  console.log(u.hash);     // پاره‌نشانی
+</script>
+</body>
+</html>

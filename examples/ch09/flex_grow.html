@@ -1,0 +1,18 @@
+<!--META {"title":"رشد و شکستن آیتم‌ها: flex و flex-wrap","file":"index.html","variants":[640,360],"h":200,"assert":["getComputedStyle(document.querySelector('.row')).flexWrap==='wrap'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>flex-grow</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 8px; font-family: Vazirmatn, sans-serif; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .item { flex: 1 1 140px; padding: 14px; background: #e8eff7; border: 1px solid #14507a; border-radius: 8px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <div class="item">یک</div><div class="item">دو</div><div class="item">سه</div><div class="item">چهار</div>
+  </div>
+</body>
+</html>

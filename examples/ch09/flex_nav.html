@@ -1,0 +1,21 @@
+<!--META {"title":"نوار منو با Flexbox","file":"index.html","w":560,"h":140,"assert":["getComputedStyle(document.querySelector('nav')).display==='flex'&&getComputedStyle(document.querySelector('nav')).justifyContent==='space-between'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>flex</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Vazirmatn, sans-serif; }
+    nav { display: flex; justify-content: space-between; align-items: center;
+          padding: 12px 20px; background: #14507a; color: #fff; }
+    .links { display: flex; gap: 18px; }
+    a { color: #fff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <nav>
+    <strong>کافه گل‌سنگ</strong>
+    <div class="links"><a href="#">خانه</a><a href="#">منو</a><a href="#">تماس</a></div>
+  </nav>
+</body>
+</html>

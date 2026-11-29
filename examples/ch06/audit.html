@@ -1,0 +1,18 @@
+<!--META {"title":"بررسی خودکار متن جایگزین تصویرها","file":"index.html","w":520,"h":200,
+ "expect":["تعداد تصویرها: 3","تصویر بدون alt: 1","src: img/cup.svg"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>بررسی دسترس‌پذیری</title></head>
+<body>
+  <img src="img/landscape.svg" alt="کوه و خورشید" width="80">
+  <img src="img/avatar.svg" alt="" width="80">
+  <img src="img/cup.svg" width="80">
+  <script>
+    const imgs = document.querySelectorAll("img");
+    const missing = [...imgs].filter(function (i) { return !i.hasAttribute("alt"); });
+    console.log("تعداد تصویرها:", imgs.length);
+    console.log("تصویر بدون alt:", missing.length);
+    missing.forEach(function (i) { console.log("src:", i.getAttribute("src")); });
+  </script>
+</body>
+</html>

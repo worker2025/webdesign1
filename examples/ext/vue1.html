@@ -1,0 +1,22 @@
+<!--META {"title":"Vue: داده‌های واکنشی، رویداد و شرط","file":"index.html","w":520,"h":200,"wait":400,"play":[["click","#plus"],["click","#plus"],["click","#plus"],["click","#toggle"]],"assert":["document.getElementById('n').textContent==='۳'&&!!document.getElementById('more')"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>Vue</title>
+  <script src="libs/vue.global.prod.js"></script>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px} button{font:inherit;padding:4px 12px} [v-cloak]{display:none}</style>
+</head>
+<body>
+  <div id="app" v-cloak>
+    <button id="plus" @click="count++">افزودن</button>
+    <strong id="n">{{ count.toLocaleString("fa-IR") }}</strong>
+    <button id="toggle" @click="open = !open">جزئیات</button>
+    <p id="more" v-if="open">با v-if عنصر کاملاً به سند افزوده یا از آن حذف می‌شود.</p>
+  </div>
+  <script>
+    Vue.createApp({
+      data() { return { count: 0, open: false }; }
+    }).mount("#app");
+  </script>
+</body>
+</html>

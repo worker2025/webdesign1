@@ -1,0 +1,20 @@
+<!--META {"title":"شبکهٔ سه‌ستونه با Grid","file":"index.html","w":520,"h":220,"assert":["getComputedStyle(document.querySelector('.g')).gridTemplateColumns.split(' ').length===3"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>grid</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 8px; font-family: Vazirmatn, sans-serif; }
+    .g { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .g div { background: #d3ece6; padding: 18px; text-align: center; border-radius: 6px; }
+    .wide { grid-column: span 2; background: #ffd9b3; }
+  </style>
+</head>
+<body>
+  <div class="g">
+    <div>۱</div><div>۲</div><div>۳</div>
+    <div class="wide">۴ (دو ستون)</div><div>۵</div>
+  </div>
+</body>
+</html>

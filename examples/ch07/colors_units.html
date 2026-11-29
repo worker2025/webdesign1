@@ -1,0 +1,19 @@
+<!--META {"title":"روش‌های نوشتن رنگ و واحدها","file":"index.html","w":520,"h":200,"assert":["getComputedStyle(document.querySelector('.a')).backgroundColor==='rgb(255, 0, 0)'&&getComputedStyle(document.querySelector('.d')).width==='160px'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>رنگ‌ها</title>
+  <style>
+    .box { display: inline-block; width: 70px; height: 70px; margin: 4px; color: white; text-align: center; line-height: 70px; }
+    .a { background: red; }                    /* نام رنگ */
+    .b { background: #14507a; }                /* هگزادسیمال */
+    .c { background: rgb(45, 138, 87); }       /* قرمز، سبز، آبی */
+    .d { background: hsl(280, 40%, 45%); width: 160px; }  /* فام، سیری، روشنایی */
+    p { font-size: 1.2rem; }                   /* rem: نسبت به اندازهٔ پایه */
+  </style>
+</head>
+<body>
+  <span class="box a">نام</span><span class="box b">هگز</span><span class="box c">RGB</span><span class="box d">HSL</span>
+  <p>این متن با اندازهٔ ۱٫۲ rem نوشته شده است.</p>
+</body>
+</html>

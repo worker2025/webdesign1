@@ -1,0 +1,17 @@
+<!--META {"title":"تعارض قاعده‌ها: کدام برنده می‌شود؟","file":"index.html","w":520,"h":180,"assert":["getComputedStyle(document.getElementById('x')).color==='rgb(0, 128, 0)'&&getComputedStyle(document.getElementById('y')).color==='rgb(0, 0, 255)'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>اولویت</title>
+  <style>
+    p        { color: red; }      /* عنصر: کمترین اولویت */
+    .m       { color: blue; }     /* کلاس */
+    #x       { color: green; }    /* شناسه */
+  </style>
+</head>
+<body>
+  <p id="x" class="m">این پاراگراف سبز است (شناسه برنده می‌شود).</p>
+  <p id="y" class="m">این پاراگراف آبی است (کلاس از عنصر قوی‌تر است).</p>
+  <p>این یکی قرمز است.</p>
+</body>
+</html>

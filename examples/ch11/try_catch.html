@@ -1,0 +1,24 @@
+<!--META {"title": "مهار خطا با try و catch", "file": "index.html", "noshot": true, "expect": ["25", "خطا: سن باید عدد باشد", "پایان بررسی"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>JS</title></head>
+<body>
+<script>
+  function parseAge(text) {
+    const n = Number(text);
+    if (Number.isNaN(n)) {
+      throw new Error("سن باید عدد باشد");
+    }
+    return n;
+  }
+  try {
+    console.log(parseAge("25"));
+    console.log(parseAge("بیست"));
+  } catch (e) {
+    console.log("خطا:", e.message);
+  } finally {
+    console.log("پایان بررسی");
+  }
+</script>
+</body>
+</html>

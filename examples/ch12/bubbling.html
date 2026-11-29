@@ -1,0 +1,21 @@
+<!--META {"title": "حباب رویداد و stopPropagation", "file": "index.html", "noshot": true, "play": [["click", "#b1"], ["click", "#b2"]], "expect": ["button 1", "middle", "outer", "button 2"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>حباب</title></head>
+<body>
+  <div id="outer"><div id="middle">
+    <button id="b1">دکمهٔ ۱</button>
+    <button id="b2">دکمهٔ ۲ (با توقف)</button>
+  </div></div>
+  <script>
+    const log = (name) => () => console.log(name);
+    document.getElementById("outer").addEventListener("click", log("outer"));
+    document.getElementById("middle").addEventListener("click", log("middle"));
+    document.getElementById("b1").addEventListener("click", log("button 1"));
+    document.getElementById("b2").addEventListener("click", function (e) {
+      console.log("button 2");
+      e.stopPropagation();
+    });
+  </script>
+</body>
+</html>

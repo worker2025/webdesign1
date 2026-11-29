@@ -1,0 +1,13 @@
+<!--META {"title":"اجرای fetch وقتی صفحه از دیسک (file://) باز شده است","file":"fetch-file.html","noshot":true,"file_url":true,
+ "expect":["خطا: Failed to fetch"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>fetch از file</title></head>
+<body>
+<script>
+  fetch("hello.html")
+    .then(function (res) { console.log("کد وضعیت:", res.status); })
+    .catch(function (err) { console.log("خطا:", err.message); });
+</script>
+</body>
+</html>

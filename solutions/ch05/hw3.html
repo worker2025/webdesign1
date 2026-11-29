@@ -1,0 +1,14 @@
+<!--META {"title":"تمرین ۳","file":"index.html","w":520,"h":300,"assert":["document.querySelectorAll('label').length>=3&&[...document.querySelectorAll('input:not([type=checkbox]),textarea')].every(e=>document.querySelector('label[for='+e.id+']'))"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>تماس</title>
+<style>label{display:block;margin-top:8px}</style></head>
+<body>
+  <form action="/contact" method="post">
+    <label for="n">نام</label><input id="n" name="n" type="text">
+    <label for="m">ایمیل</label><input id="m" name="m" type="email">
+    <label for="t">پیام</label><textarea id="t" name="t" rows="3"></textarea>
+    <button>ارسال</button>
+  </form>
+</body>
+</html>

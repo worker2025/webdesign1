@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>کد وضعیت</title></head>
+<body>
+<p>نتیجه در کنسول چاپ می‌شود.</p>
+<script>
+  async function check(name) {
+    const res = await fetch(name);
+    const type = res.headers.get("content-type");
+    if (res.ok) {
+      console.log(name, res.status, res.ok, type.split(";")[0]);
+    } else {
+      console.log(name, res.status, res.ok);
+    }
+  }
+  check("hello.html").then(() => check("nothing.html"));
+</script>
+</body>
+</html>

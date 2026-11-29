@@ -1,0 +1,13 @@
+<!--META {"title": "خطای عمدی: تغییر دادن const", "file": "error.html", "noshot": true, "teach_err": true, "err": ["Assignment to constant variable"], "expect": ["نرخ: 10"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>JS</title></head>
+<body>
+<script>
+  const rate = 10;
+  console.log("نرخ:", rate);
+  rate = 12;                      // خطا: const تغییر نمی‌کند
+  console.log("این خط اجرا نمی‌شود");
+</script>
+</body>
+</html>

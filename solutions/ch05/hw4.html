@@ -1,0 +1,15 @@
+<!--META {"title":"تمرین ۴","file":"index.html","w":520,"h":320,"play":[["click","button"]],"assert":["document.querySelector('form').checkValidity()===false"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>سفارش</title>
+<style>label{display:block;margin-top:8px}</style></head>
+<body>
+  <form action="/order" method="post">
+    <label for="q">تعداد (۱ تا ۵)</label>
+    <input id="q" name="q" type="number" min="1" max="5" required>
+    <label for="d">تاریخ تحویل</label>
+    <input id="d" name="d" type="date" required>
+    <button type="submit">ثبت</button>
+  </form>
+</body>
+</html>

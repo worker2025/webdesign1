@@ -1,0 +1,21 @@
+<!--META {"title":"تصویر و فونت انعطاف‌پذیر","file":"index.html","variants":[700,360],"h":200,"assert":["document.querySelector('img').getBoundingClientRect().width<=window.innerWidth"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>انعطاف‌پذیر</title>
+  <style>
+    body { margin: 8px; font-family: Vazirmatn, sans-serif; }
+    h1 { font-size: clamp(1.2rem, 4vw, 2rem); }
+    img { max-width: 100%; height: auto; display: block; }
+    .wrap { max-width: 520px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>عنوان با اندازهٔ متغیر</h1>
+    <img src="img/landscape.svg" alt="منظرهٔ کوهستان" width="800" height="500">
+  </div>
+</body>
+</html>

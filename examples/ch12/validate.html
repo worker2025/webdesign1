@@ -1,0 +1,46 @@
+<!--META {"title":"اعتبارسنجی فرم با JavaScript","file":"index.html","w":480,"h":300,"play":[["fill","#name","س"],["fill","#age","12"],["click","button"]],"assert":["document.querySelectorAll('.err').length===2"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>اعتبارسنجی</title>
+  <style>
+    body { font-family: Vazirmatn, sans-serif; margin: 16px; }
+    label { display: block; margin-top: 8px; }
+    input { font: inherit; padding: 4px; }
+    .err { color: #b3261e; font-size: 14px; margin: 2px 0 0; }
+    input.bad { border: 2px solid #b3261e; }
+  </style>
+</head>
+<body>
+  <form id="f" novalidate>
+    <label for="name">نام (حداقل ۳ حرف)</label>
+    <input id="name" type="text">
+    <label for="age">سن (۱۸ تا ۶۰)</label>
+    <input id="age" type="number">
+    <p><button type="submit">ثبت</button></p>
+  </form>
+  <script>
+    document.getElementById("f").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.querySelectorAll(".err").forEach((p) => p.remove());
+      document.querySelectorAll(".bad").forEach((i) => i.classList.remove("bad"));
+      const checks = [
+        { el: document.getElementById("name"), ok: (v) => v.trim().length >= 3, msg: "نام باید دست‌کم ۳ حرف باشد." },
+        { el: document.getElementById("age"), ok: (v) => Number(v) >= 18 && Number(v) <= 60, msg: "سن باید بین ۱۸ و ۶۰ باشد." }
+      ];
+      let valid = true;
+      for (const c of checks) {
+        if (!c.ok(c.el.value)) {
+          valid = false;
+          c.el.classList.add("bad");
+          const p = document.createElement("p");
+          p.className = "err";
+          p.textContent = c.msg;
+          c.el.after(p);
+        }
+      }
+      if (valid) console.log("فرم معتبر است");
+    });
+  </script>
+</body>
+</html>

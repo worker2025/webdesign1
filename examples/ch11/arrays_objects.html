@@ -1,0 +1,23 @@
+<!--META {"title": "آرایه و شیء", "file": "index.html", "noshot": true, "expect": ["4 120 50", "(4) [240, 160, 400, 100]", "(2) [120, 200]", "سارا 20 پایگاه داده", "{name: 'سارا', age: 20, courses: (2) ['وب', 'پایگاه داده'], city: 'شیراز'}", "{\"name\":\"سارا\",\"age\":20,\"courses\":[\"وب\",\"پایگاه داده\"],\"city\":\"شیراز\"}", "name = سارا", "age = 20", "courses = وب,پایگاه داده", "city = شیراز"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>JS</title></head>
+<body>
+<script>
+  const prices = [120, 80, 200];
+  prices.push(50);
+  console.log(prices.length, prices[0], prices[prices.length - 1]);
+  console.log(prices.map((p) => p * 2));
+  console.log(prices.filter((p) => p > 100));
+
+  const student = { name: "سارا", age: 20, courses: ["وب", "پایگاه داده"] };
+  console.log(student.name, student["age"], student.courses[1]);
+  student.city = "شیراز";
+  console.log(student);
+  console.log(JSON.stringify(student));
+  for (const key in student) {
+    console.log(key + " = " + student[key]);
+  }
+</script>
+</body>
+</html>

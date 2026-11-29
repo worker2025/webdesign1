@@ -1,0 +1,26 @@
+<!--META {"title":"فونت فارسی با @font-face و ویژگی‌های متن","file":"index.html","w":520,"h":240,"wait":600,"assert":["document.fonts.check('16px MyVazir')"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>فونت</title>
+  <style>
+    @font-face {
+      font-family: "MyVazir";
+      src: url("fonts/Vazirmatn-Regular.woff2") format("woff2");
+      font-weight: 400;
+    }
+    @font-face {
+      font-family: "MyVazir";
+      src: url("fonts/Vazirmatn-Bold.woff2") format("woff2");
+      font-weight: 700;
+    }
+    body { font-family: "MyVazir", Tahoma, sans-serif; line-height: 1.9; }
+    h1 { font-size: 28px; font-weight: 700; }
+    p  { font-size: 16px; text-align: justify; }
+  </style>
+</head>
+<body>
+  <h1>طراحی وب با فونت فارسی</h1>
+  <p>اگر فونت روی رایانهٔ کاربر نصب نباشد، مرورگر فایل فونت را از سایت می‌گیرد. فهرست نام‌ها به‌ترتیب اولویت است و آخرین مورد، یک خانوادهٔ عمومی است.</p>
+</body>
+</html>

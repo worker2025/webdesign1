@@ -1,0 +1,23 @@
+<!--META {"title":"طراحی ریسپانسیو با Media Query","file":"index.html","variants":[700,360],"h":200,"assert":["getComputedStyle(document.querySelector('.menu')).flexDirection==='row'||getComputedStyle(document.querySelector('.menu')).flexDirection==='column'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ریسپانسیو</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 8px; font-family: Vazirmatn, sans-serif; }
+    .menu { display: flex; flex-direction: column; gap: 6px; }
+    .menu a { padding: 10px; background: #e8eff7; text-align: center; text-decoration: none; color: #14507a; border-radius: 6px; }
+    @media (min-width: 600px) {
+      .menu { flex-direction: row; }
+      .menu a { flex: 1; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="menu"><a href="#">خانه</a><a href="#">محصولات</a><a href="#">درباره ما</a><a href="#">تماس</a></nav>
+  <h1>فروشگاه نمونه</h1>
+</body>
+</html>

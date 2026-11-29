@@ -1,0 +1,28 @@
+<!--META {"title":"فرم ثبت‌نام با برچسب‌های مرتبط","file":"index.html","w":520,"h":420,"play":[["fill","#name","سارا"],["fill","#email","sara@example.com"],["select","#city","tehran"],["check","#agree"]],"assert":["document.querySelector('label[for=name]')&&document.querySelectorAll('input,select,textarea,button').length===6"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>ثبت‌نام</title>
+  <style>
+    label { display: block; margin-top: 10px; }
+    input, select, textarea { font: inherit; padding: 4px; }
+  </style>
+</head>
+<body>
+  <form action="/register" method="post">
+    <label for="name">نام</label>
+    <input type="text" id="name" name="name" required>
+    <label for="email">ایمیل</label>
+    <input type="email" id="email" name="email" required>
+    <label for="city">شهر</label>
+    <select id="city" name="city">
+      <option value="tehran">تهران</option>
+      <option value="shiraz">شیراز</option>
+    </select>
+    <label for="note">توضیح</label>
+    <textarea id="note" name="note" rows="2"></textarea>
+    <label><input type="checkbox" id="agree" name="agree"> قوانین را می‌پذیرم</label>
+    <button type="submit">ارسال</button>
+  </form>
+</body>
+</html>

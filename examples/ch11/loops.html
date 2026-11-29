@@ -1,0 +1,23 @@
+<!--META {"title": "حلقه‌ها: for، while و for...of", "file": "index.html", "noshot": true, "expect": ["دور 1", "دور 2", "دور 3", "شمارش معکوس: 3", "شمارش معکوس: 2", "شمارش معکوس: 1", "سیب", "گلابی", "انار"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><title>JS</title></head>
+<body>
+<script>
+  for (let i = 1; i <= 3; i++) {
+    console.log("دور", i);
+  }
+
+  let n = 3;
+  while (n > 0) {
+    console.log("شمارش معکوس:", n);
+    n--;
+  }
+
+  const fruits = ["سیب", "گلابی", "انار"];
+  for (const f of fruits) {
+    console.log(f);
+  }
+</script>
+</body>
+</html>

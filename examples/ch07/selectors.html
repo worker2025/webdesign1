@@ -1,0 +1,24 @@
+<!--META {"title":"انتخابگرهای پایه","file":"index.html","w":520,"h":260,"assert":["getComputedStyle(document.querySelector('li:nth-child(odd)')).backgroundColor==='rgb(232, 239, 247)'&&getComputedStyle(document.querySelector('#title')).color==='rgb(179, 38, 30)'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>انتخابگرها</title>
+  <style>
+    h1, h2 { font-family: Vazirmatn, sans-serif; }   /* گروه */
+    #title { color: #b3261e; }                        /* شناسه */
+    .note { color: #1d6fa5; font-weight: bold; }      /* کلاس */
+    ul li { padding: 2px 8px; }                       /* فرزند (نسلی) */
+    li:nth-child(odd) { background: #e8eff7; }        /* شبه‌کلاس */
+  </style>
+</head>
+<body>
+  <h1 id="title">فهرست خرید</h1>
+  <p class="note">فقط موارد ضروری را بخرید.</p>
+  <ul>
+    <li>نان</li>
+    <li>شیر</li>
+    <li>تخم‌مرغ</li>
+    <li>پنیر</li>
+  </ul>
+</body>
+</html>

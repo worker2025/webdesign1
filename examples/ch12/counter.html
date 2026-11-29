@@ -1,0 +1,20 @@
+<!--META {"title":"شمارندهٔ کلیک با addEventListener","file":"index.html","w":420,"h":150,"play":[["click","#btn"],["click","#btn"],["click","#btn"]],"assert":["document.getElementById('count').textContent==='۳'"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>شمارنده</title>
+  <style>body{font-family:Vazirmatn,sans-serif;margin:16px} button{font:inherit;padding:6px 16px}</style>
+</head>
+<body>
+  <p>تعداد کلیک: <strong id="count">۰</strong></p>
+  <button id="btn">یک کلیک اضافه کن</button>
+  <script>
+    let n = 0;
+    const out = document.getElementById("count");
+    document.getElementById("btn").addEventListener("click", function () {
+      n++;
+      out.textContent = n.toLocaleString("fa-IR");
+    });
+  </script>
+</body>
+</html>

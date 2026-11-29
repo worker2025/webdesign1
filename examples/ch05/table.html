@@ -1,0 +1,25 @@
+<!--META {"title":"جدول با سرستون، caption و ادغام سلول","file":"index.html","w":560,"h":260,"assert":["document.querySelectorAll('th').length===3&&document.querySelector('td[colspan]')"]} META-->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><title>جدول</title>
+  <style>
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #888; padding: 6px 14px; }
+    th { background: #e8eff7; }
+  </style>
+</head>
+<body>
+  <table>
+    <caption>قیمت نوشیدنی‌ها (تومان)</caption>
+    <thead>
+      <tr><th>نوشیدنی</th><th>کوچک</th><th>بزرگ</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>اسپرسو</td><td>۸۰</td><td>۱۱۰</td></tr>
+      <tr><td>لاته</td><td>۹۵</td><td>۱۳۰</td></tr>
+      <tr><td colspan="3">قیمت‌ها بدون مالیات است.</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

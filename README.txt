@@ -1,5 +1,7 @@
 # طراحی وب ۱ — مثال‌ها و مواد همراه کتاب
 
+[![DOI](https://zenodo.org/badge/github/1476608792.svg)](https://doi.org/10.5281/zenodo.24672083)
+
 **HTML + CSS + JavaScript (مقدمات وب)**
 
 مخزن همراه کتاب **«طراحی وب ۱»** نوشتهٔ دکتر داریوش علیپور و دکتر مینوش حیدری.
@@ -72,6 +74,16 @@ cd webdesign1
 - ارسال **Pull Request** برای اصلاح پیشنهادی
 - کانال تلگرام: [@AI_and_Philosophy](https://t.me/AI_and_Philosophy)
 - وب‌سایت: [tirotir.ir](https://tirotir.ir)
+
+## ارجاع و استناد
+
+هر انتشار (Release) این مخزن به‌صورت خودکار در [Zenodo](https://zenodo.org) بایگانی می‌شود و شناسهٔ پایدار DOI دارد. برای ارجاع به کتاب یا مواد آن از این شناسه استفاده کنید:
+
+[![DOI](https://zenodo.org/badge/github/1476608792.svg)](https://doi.org/10.5281/zenodo.24672083)
+
+نمونهٔ ارجاع:
+
+> علیپور، داریوش و حیدری، مینوش (۱۴۰۵). *طراحی وب ۱: HTML + CSS + JavaScript (مقدمات وب)*. چاپ اول. Zenodo. https://doi.org/10.5281/zenodo.24672083
 
 ## نویسندگان
 
